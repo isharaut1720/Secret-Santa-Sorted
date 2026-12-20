@@ -169,7 +169,7 @@ http://localhost:5173
 Participant and organiser access tokens are used to protect individual actions and match results.
 
 Access tokens are stored in the browser. This is a hackathon MVP and does not implement full account authentication or production-grade security.
-
+git commit -m "Update project documentation"
 ## 🧪 Testing
 
 The application was locally tested for:
@@ -181,9 +181,11 @@ The application was locally tested for:
 - Prevention of self-assignment.
 - Private match revelation.
 
-👩‍💻 Author
+## 👩‍💻 Team Members
 
-Isha Raut
+- Isha Raut
+- Akshita
+- Debjani
 
 B.Tech Computer Science and Engineering
 
